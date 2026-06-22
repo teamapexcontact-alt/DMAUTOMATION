@@ -1,6 +1,6 @@
 import express from 'express'
 import cors from 'cors'
-import './config'
+import { config, allowedOrigins } from './config'
 import { handleWebhookVerify, handleWebhookEvent } from './webhook/handler'
 import instagramRoutes from './routes/instagram'
 import automationRoutes from './routes/automations'
@@ -11,7 +11,7 @@ import { bestToken } from './services/instagram'
 const app = express()
 
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://localhost:4000'],
+  origin: allowedOrigins,
   credentials: true,
 }))
 

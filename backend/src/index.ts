@@ -3,11 +3,14 @@ require('dotenv').config()
 import app from './app'
 import { config } from './config'
 
+const url = config.baseUrl || `http://localhost:${config.port}`
+
 console.log('')
 console.log('╔══════════════════════════════════════╗')
-console.log(`║  Server  : http://localhost:${config.port}        ║`)
-console.log(`║  Health  : http://localhost:${config.port}/health  ║`)
-console.log(`║  Webhook : http://localhost:${config.port}/webhook ║`)
+console.log(`║  Server  : ${`${url}`.padEnd(36)}║`)
+console.log(`║  Health  : ${`${url}/health`.padEnd(36)}║`)
+console.log(`║  Webhook : ${`${url}/webhook`.padEnd(36)}║`)
+if (config.baseUrl) console.log(`║  🌐 PRODUCTION MODE                        ║`)
 console.log('╚══════════════════════════════════════╝')
 console.log('')
 
