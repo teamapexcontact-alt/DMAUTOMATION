@@ -1,0 +1,11 @@
+{
+  "name": "apex-automation",
+  "version": "1.0.0",
+  "description": "Instagram Comment Auto-Reply Backend",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc --outDir dist"
+  },
+  "engines": { "node": ">=18" }
+}

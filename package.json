@@ -1,0 +1,11 @@
+{
+  "name": "apex-dm-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instagram Reel Comment Auto-Reply & DM Automation System",
+  "scripts": {
+    "start": "node backend/dist/index.js",
+    "build": "cd backend && npx tsc --outDir dist",
+    "dev": "cd backend && npx ts-node src/index.ts"
+  }
+}
