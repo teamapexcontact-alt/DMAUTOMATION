@@ -5,7 +5,7 @@
   "description": "Instagram Reel Comment Auto-Reply & DM Automation System",
   "scripts": {
     "start": "node backend/dist/index.js",
-    "build": "cd backend && npm install && npx tsc --outDir dist",
+    "build": "cd backend && npm install --include=dev && ./node_modules/.bin/tsc",
     "dev": "cd backend && npx ts-node src/index.ts"
   }
 }
